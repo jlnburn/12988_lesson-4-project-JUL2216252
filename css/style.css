@@ -1,0 +1,36 @@
+/*
+Name : Julian Burnley
+Course: CIS233DA
+Section: 12988 
+Instructor : Brian Thurber
+*/
+
+
+/*Fonts
+font-family: 'Fira Sans', sans-serif;
+font-family: 'IBM Plex Sans Arabic', sans-serif;
+font-family: 'Open Sans', sans-serif;
+font-family: 'PT Sans', sans-serif;
+font-family: 'Red Hat Mono', monospace;
+font-family: 'Roboto Mono', monospace;
+*/
+
+
+/* Browser reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   }
+
+      /* Color scheme*/
+
+      :root {
+
+        --background-primary: rgb(226,135,67);
+        --text-background-primary: #21130d;
+        --background-secondary: #eab676;
+        --text-background-secondary: #eeeee4;
+        --background-tertiary: rgb(118,181,197);
+        --text-background-tertiary: #063970;
+      }
