@@ -29,8 +29,99 @@ font-family: 'Roboto Mono', monospace;
 
         --background-primary: rgb(226,135,67);
         --text-background-primary: #21130d;
-        --background-secondary: #eab676;
-        --text-background-secondary: #eeeee4;
+        --background-secondary: #ac722b;
+        --text-background-secondary: white;
         --background-tertiary: rgb(118,181,197);
         --text-background-tertiary: #063970;
       }
+
+      /*Style*/
+
+      body  {
+          display: grid;
+  grid-template-columns:
+    
+    1fr;
+  grid-template-rows:
+3fr
+2.5fr
+auto
+2.5fr;
+overflow: hidden auto;
+
+
+      }
+
+      header {
+          grid-row-start: 1;
+          grid-row-end: 2;
+          background-color: var(--background-primary);
+          color: var(--text-background-secondary);
+      }
+
+      h1 {
+        text-align: center;
+        padding: .25em;
+      
+      }
+      nav a {
+          grid-row-start: 2;
+          grid-row-end: 3;
+          background-color: var(--background-primary);
+          color: var(--text-background-secondary);
+          padding: 0.5em;
+          text-decoration: none;
+          
+      }
+
+      nav a:hover {
+        background-color: var(--text-background-secondary);
+        color: var(--background-secondary);
+      
+    }
+
+     
+     li {
+         list-style: none;
+        display: inline-flex;
+        justify-content: space-between;
+        padding-left: 395px;
+        font-size: large;
+        color: var(--text-background-secondary);
+        
+        
+     }
+        
+       
+
+      main {
+          grid-row-start: 3;
+          grid-row-end: 4;
+          height: 25%;
+  
+          
+      }
+
+      footer {
+          background-color: var(--background-primary);
+          color: var(--text-background-tertiary);
+          display: inline-flex;
+          justify-content: space-evenly;
+          height: 50%;
+          padding: .5em;
+          
+         
+      }
+
+      h1, h2 {
+        font-family: 'Fira Sans', sans-serif, 'IBM Plex Sans Arabic', sans-serif;
+        
+
+      }
+
+      body {
+        font-family: 'PT Sans', sans-serif, 'Open Sans', sans-serif;
+
+      }
+
+
