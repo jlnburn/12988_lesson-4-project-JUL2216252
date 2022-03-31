@@ -11,21 +11,24 @@
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Fira+Sans:wght@100&family=IBM+Plex+Sans+Arabic:wght@100&family=Open+Sans:wght@300&family=PT+Sans&family=Red+Hat+Mono:wght@300&family=Roboto+Mono:wght@100&display=swap');
         </style>
-<title></title>
+<title>Grid CheatSheet</title>
 <link href="../12988_lesson-4-project-JUL2216252/css/style.css" rel="stylesheet">
 </head>
-<div class="grid"></div>
+
 <body>
+<main>
+<div class="grid">
 
     <header>
 
         <h1>Lesson 4 Project</h1>
-<div class="NAV"></div>
+        
+<div class="navigation">
         <nav>
             <ul>
               <li><a href="./index.html">Home</a></li>
               <li><a href="./grid-cheatsheet.html">Grid Cheatsheet</a></li>
-              <li><a href="../12988_lesson-4-practice-activities-JUL2216252/index.html">Practice Activity</a></li>
+              <li><a href="../12988_lesson-4-practice-activities-JUL2216252/index.html">Practice Activities</a></li>
             </ul>
          </nav>
         </div>
@@ -34,216 +37,307 @@
 
     </header>
 
-    <main>
 
-    <h2>Terminology</h2>
+
+    <h2 class="hterm">Terminology</h2>
+
+
+    <div class="termlist">
 
     <dl class="Terminology">
-<div class="termlist">
- 
-        <dt class="term1" >Grid Container</dt>
-       <div class="def1"> <dd class="desc1">The grid container holds all the contents placed on the grid.</dd></div>
-    
 
-    
-        <dt class="term2">Grid Item</dt>
-       <div class="def2"> <dd class="desc2">The contents of the grid container are called the grid items.</dd></div>
-    
+ <div class="term">
+        <dt>Grid Container</dt>
+</div>
 
-    
-        <dt class="term3">Track</dt>
-       <div class="def3"> <dd class="desc3">The track runs from one end of the container to the other.</dd></div>
+<div class="desc">
+        <dd>The grid container holds all the contents placed on the grid.</dd>
+</div>   
+
+<div class="term">   
+        <dt>Grid Item</dt>
+</div>
+
+<div class="desc">
+        <dd>The contents of the grid container are called the grid items.</dd>
+</div>
+
+<div class="term">   
+        <dt>Track</dt>
+</div> 
+
+<div class="desc">
+        <dd>The track runs from one end of the container to the other.</dd>
+</div> 
         
+<div class="term">
+        <dt>Cell</dt>
+</div>
 
-        <dt class="term4">Cell</dt>
-        <div class="def4"><dd class="desc4">The cell are squares or rectangles formed by the rows and columns.</dd></div>
-    
-
-    
-        <dt class="term5">Area</dt>
-       <div class="def5"><dd class="desc5">A rectangle or square of two or more grid cells.</dd></div> 
-    
-
-    
-        <dt class="term6">Explicit Grid</dt>
-        <div class="def6"><dd class="desc6">The template columns, rows and area form the explicit grid.</dd></div>
-    
-    
-    
-        <dt class="term7">Implicit Grid</dt>
-        <div class="def7"><dd class="desc7"> Tracks automatically generated when the grid container adds grid lines.</dd></div>
+<div class="desc">
+        <dd>The cell are squares or rectangles formed by the rows and columns.</dd>
+</div> 
     
 
-    
-        <dt class="term8">Grid Template</dt>
-        <div class="def8"><dd class="desc8">The grid template defines the grid columns, rows and areas.</dd></div>
+<div class="term">
+        <dt>Area</dt>
+</div>
+
+<div class="desc">
+       <dd>A rectangle or square of two or more grid cells.</dd>
+</div> 
     
 
-    
-        <dt class="term9">Gutters</dt>
-        <div class="def9"><dd class="desc9">The spaces between grid tracks are called Gutters.</dd></div>
-    
+<div class="term">   
+        <dt>Explicit Grid</dt>
+</div>
 
+<div class="desc">
+        <dd>The template columns, rows and area form the explicit grid.</dd>
+</div>    
     
-        <dt class="term10">Grid Naming</dt>
-        <div class="def10"><dd class="desc10">When grid lines are assigned names that define a grid area.</dd></div>
-    
+<div class="term">    
+        <dt>Implicit Grid</dt>
+</div>
 
-    </dl>
+<div class="desc">
+        <dd> Tracks automatically generated when the grid container adds grid lines.</dd>
+</div> 
+
+<div class="term">
+        <dt>Grid Template</dt>
+</div>
+
+<div class="desc">
+        <dd>The grid template defines the grid columns, rows and areas.</dd>
+</div>
+    
+<div class="term">   
+        <dt>Gutters</dt>
+</div>
+
+<div class="desc">
+        <dd>The spaces between grid tracks are called Gutters.</dd>
+</div>       
+    
+<div class="term">  
+        <dt>Grid Naming</dt>
+</div>
+
+<div class="desc">
+        <dd>When grid lines are assigned names that define a grid area.</dd>
+</div>
+
+</dl>
 
 </div>
 
-    <h2>Properties</h2>
+</div>
 
-    <dl class="Properties">
+<div class="properties">
 
-    <div>
+    <h2 class="hprop">Properties</h2>
+
+
+
+<dl class="Proplist">
+
+<div class="prop1">
+
         <dt>column-gap;</dt>
-        <dd>length; /*A specified length that will set the gap between the columns*/ normal; /*Default value. Specifies a normal gap between the columns. */ initial; /*Sets this property to its default value. */ inherit; /* Inherits this property from its parent element. */</dd>
-    </div>
+</div>
 
-    <div>
-        <dt>grid-template-rows;</dt>
-        <dd>none; /*No size is set. Rows are created if needed */ auto; /*The size of the rows is determined by the size of the container. */ max-content; /*Sets the size of each row to depend on the largest item in the row. */ min-content; /* Sets the size of each row to depend on the smallest item in the row*/ length; /* Sets the size of the rows, by using a legal length value.*/</dd>
-    </div>
+<div class="def1">
+    <dd>                length;    /*A specified length that will set the gap between the columns*/ normal; /*Default value. Specifies a normal gap between the columns. */ </dd>
+</div>
 
-    <div>
-        <dt>grid-template-columns;</dt>
-        <dd>none; /*Default value. Columns are created if needed */ auto; /*	The size of the columns is determined by the size of the container. */ max-content;  /*Sets the size of each column to depend on the largest item in the column */ min-content; /*Sets the size of each column to depend on the smallest item in the column */ length; /*Sets the size of the columns, by using a legal length value. */ initial; /*	Sets this property to its default value. */ inherit; /*Inherits this property from its parent element. */</dd>
-    </div>
+<div class="prop2">  
+    <dt>grid-template-rows;</dt>
+</div>
 
-    <div>
-        <dt>grid-template-areas;</dt>
-        <dd>none; /*Default value. No named grid areas. */ itemnames; /*A sequence that specifies how each columns and row should display */</dd>
-    </div>
+<div class="def2">
+     <dd>       none; /*No size is set. Rows are created if needed */ auto; /*The size of the rows is determined by the size of the container. */ </dd>
+</div>
+    
+<div class="prop3"> 
+    <dt>grid-template-columns;</dt>
+</div>
 
-    <div>
-        <dt>grid-auto-rows;</dt>
-        <dd>auto; /*Default value. The size of the rows is determined by the size of the largest item in the row */ max-content; /*Sets the size of each row to depend on the largest item in the row */ min-content; /* Sets the size of each row to depend on the largest item in the row*/ length; /*Sets the size of the rows, by using a legal length value. */</dd>
-    </div>
+<div class="def3">
+     <dd>none; /*Default value. Columns are created if needed */  max-content;  /*Sets the size of each column to depend on the largest item in the column */</dd>
+</div>
+    
+<div class="prop4"> 
+    <dt>grid-template-areas;</dt>
+</div>
 
-    <div>
-        <dt>grid-auto-columns;</dt>
-        <dd>auto; /* 	Default value. The size of the columns is determined by the size of the container*/ max-content; /*Sets the size of each column depending on the largest item in the column */ min-content; /*Sets the size of each column depending on the smallest item in the column */ minmax(min.max); /*Sets a size range greater than or equal to min and less than or equal to max */  length; /*	Sets the size of the columns, by using a legal length value. */ %; /*Sets the size of the columns, by using a percent value */</dd>
+<div class="def4">
+    <dd>none; /*Default value. No named grid areas. */ itemnames; /*A sequence that specifies how each columns and row should display */</dd>
+</div>  
 
-    </div>
+<div class="prop5">    
+    <dt>grid-auto-rows;</dt>
+</div>
 
-    <div>
+<div class="def5">
+    <dd>auto; /*Default value. The size of the rows is determined by the size of the largest item in the row */ max-content; /*Sets the size of each row to depend on the largest item in the row */ </dd>
+</div>
+
+<div class="prop6">    
+    <dt>grid-auto-columns;</dt>
+</div>
+
+<div class="def6">
+        <dd>auto; /* 	Default value. The size of the columns is determined by the size of the container*/ max-content; /*Sets the size of each column depending on the largest item in the column */  </dd>
+    </div>     
+
+    <div class="prop7"> 
         <dt>grid-auto-flow;</dt>
-        <dd>row; /*Default value. Places items by filling each row */ column /*Places items by filling each column */ dense; /* Place items to fill any holes in the grid*/ row dense; /*Places items by filling each row, and fill any holes in the grid */ column dense /*Places items by filling each column, and fill any holes in the grid */</dd>
     </div>
 
-    <div>
-        <dt>grid-area;</dt>
-        <dd>grid-row-start; /*Specifies on which row to start displaying the item. */ grid-column-start; /*Specifies on which column to start displaying the item. */ grid-row-end; /*	Specifies on which row-line to stop displaying the item, or how many rows to span. */ grid-column-end; /*Specifies on which column-line to stop displaying the item, or how many columns to span. */ itemname /*Specifies a name for the grid item */</dd>
-    </div>
+<div class="def7"> 
+        <dd>row;  column /*Places items by filling each column */ dense;  /* Place items to fill any holes in the grid*/</dd>
+</div>
 
-    <div>
-        <dt>grid-column;</dt>
-        <dd>grid-column-start; /*Specifies on which column to start displaying the item. */ grid-column-end; /*Specifies on which column-line to stop displaying the item, or how many columns to span. */</dd>
-    </div>
+<div class="prop8"> 
+    <dt>grid-area;</dt>
+</div>
 
-    <div>
+<div class="def8">
+    <dd>grid-row-start; /*Specifies on which row to start displaying the item. */ grid-row-end; /*	Specifies on which row-line to stop displaying the item, or how many rows to span. */ </dd>
+</div> 
+
+   <div class="prop9">    
+   <dt>grid-column;</dt>
+</div>
+
+<div class="def9">
+    <dd>grid-column-start; /*Specifies on which column to start displaying the item. */ grid-column-end; /*Specifies on which column-line to stop displaying the item, or how many columns to span. */</dd>
+</div>
+
     
-        <dt>grid-column-end;</dt>
-        <dd>auto; /*Default value. The item will span one column */ span n; /*Specifies the number of columns the item will span */ column-line; /*Specifies on which column to end the display of the item */</dd>
+<div class="prop10"> 
+    <dt>grid-column-end;</dt>
+</div>
 
-    </div>
+<div class="def10">
+        <dd>auto; /*Default value. The item will span one column */ span n;  /*Specifies the number of columns the item will span */ </dd>
 
-    <div>
-        <dt>grid-column-gap;</dt>
-        <dd>length; /*Any legal length value, like px or %. 0 is the default value. */</dd>
+</div>
 
-    </div>
+ <div class="prop11"> 
+    <dt>grid-column-gap;</dt>
+ </div>
 
-    <div>
-        <dt>grid-column-start;</dt>
-        <dd>auto; /* Default value. The item will be placed following the flow*/ span n; /*Specifies the number of columns the item will span */ column-line; /*Specifies on which column to
-            start the display of the item */</dd>
-
-
-     </div>
-     
-     <div>
-        <dt>grid-gap;</dt>
-        <dd>grid-row-gap; /* Sets the size of the gap between the rows in a grid layout. 0 is the default value*/ grid-column-gap; /*Sets the size of the gap between the columns in a grid layout. 0 is the default value */</dd>
+ <div class="def11">
+       <dd>length;  /*Any legal length value, like px or %. 0 is the default value. */</dd>
+</div>
 
 
-    </div>
-    
-    <div>
-        <dt>grid-row;</dt>
+<div class="prop12"> 
+    <dt>grid-column-start;</dt>
+</div>
+
+<div class="def12">
+        <dd>auto; /* Default value. The item will be placed following the flow*/ span n; /*Specifies the number of columns the item will span */</dd>
+</div>
+
+<div class="prop13"> 
+     <dt>grid-gap;</dt>
+</div>
+
+<div class="def13">
+        <dd>grid-row-gap;  /* Sets the size of the gap between the rows in a grid layout. 0 is the default value*/ grid-column-gap; /*Sets the size of the gap between the columns in a grid layout. 0 is the default value */</dd>
+</div>
+
+
+<div class="prop14">    
+<dt>grid-row;</dt>
+</div>
+
+<div class="def14">
         <dd>grid-row-start; /*	Specifies on which row to start displaying the item.*/ grid-row-end; /*	Specifies on which row-line to stop displaying the item, or how many rows to span. */</dd>
+</div>
 
+<div class="prop15"> 
+    <dt>grid-row-end;</dt>
+</div>
 
-    </div>
-    
+<div class="def15">
+        <dd>auto; /*Default value. The item will span one row. */ span n; /* Specifies the number of rows the item will span.*/ </dd>
+</div>
 
+<div class="prop16"> 
+    <dt>grid-row-gap;</dt>
+</div>
 
-    <div>
-        <dt>grid-row-end;</dt>
-        <dd>auto; /*Default value. The item will span one row. */ span n; /* Specifies the number of rows the item will span.*/ row-line; /*Specifies on which row to end the display of the item. */</dd>
-
-
-    </div>
-    
-    <div>
-        <dt>grid-row-gap;</dt>
+<div class="def16">
         <dd>length; /*Any legal length value, like px or %. 0 is the default value */</dd>
+</div>
 
+<div class="prop17"> 
+    <dt>grid-row-start;</dt>
+</div>
 
-    </div>
+<div class="def17">
+      <dd>auto; /* Default value. The item will be placed by following the flow.*/ row-line; /* 	Specifies on which row to start the display of the item.*/</dd>
+</div>
     
-    <div>
-        <dt>grid-row-start;</dt>
-        <dd>auto; /* Default value. The item will be placed by following the flow.*/ row-line; /* 	Specifies on which row to start the display of the item.*/</dd>
+<div class="prop18"> 
+   <dt>grid-template;</dt>
+</div>
 
-    </div>
+<div class="def18">
+        <dd>grid-template rows/columns; /* Specifies the size(s) of the columns and rows*/ grid-template-areas; /*Specifies the grid layout using named items */ </dd>
+</div>
     
-    <div>
+<div class="prop19"> 
+   <dt>masonry-auto-flow;</dt>
+</div>
 
-        <dt>grid-template;</dt>
-        <dd>grid-template rows/columns; /* Specifies the size(s) of the columns and rows*/ grid-template-areas; /*Specifies the grid layout using named items */ initial; /*Sets this property to its default value. */ inherit; /*Inherits this property from its parent element. */</dd>
+<div class="def19">
+        <dd>pack; /* As per the default masonry algorithm, items will be placed into the track with the most room.*/ next; /*Items will be placed one after the other in the grid axis. */  </dd>
+</div>
 
-    </div>
-    
-    <div>
+<div class="prop20"> 
+   <dt>align-tracks;</dt>
+</div>
 
-        <dt>masonry-auto-flow;</dt>
-        <dd>pack; /* As per the default masonry algorithm, items will be placed into the track with the most room.*/ next; /*Items will be placed one after the other in the grid axis. */ definite-first; /*Display as in the default masonry algorithm, placing items with a definite place first before placing other masonry items */ ordered; /*Ignore any items with a definite placement, and place everything according to order-modified document order. */ </dd>
+<div class="def20">
+        <dd>start; /* The items are packed flush to each other toward the start edge of the alignment container in the masonry axis.*/ end; /* The items are packed flush to each other toward the end edge of the alignment container in the masonry axis.*/</dd>
+</div>
 
-    </div>
-    
-    <div>
+<div class="prop21"> 
+    <dt>justify-tracks;</dt>
+</div>
 
-        <dt>align-tracks;</dt>
-        <dd>start; /* The items are packed flush to each other toward the start edge of the alignment container in the masonry axis.*/ end; /* The items are packed flush to each other toward the end edge of the alignment container in the masonry axis.*/ center; The items are packed flush to each other toward the center of the alignment container along the masonry axis.</dd>
+<div class="def21">
+     
+            <dd>>start; /* The items are packed flush to each other toward the start edge of the alignment container in the masonry axis.*/ end;  /* The items are packed flush to each other toward the end edge of the alignment container in the masonry axis.*/</dd>
+</div>
 
-    </div>
-    
-    <div>
 
-        <dt>justify-tracks;</dt>
-        <dd>>start; /* The items are packed flush to each other toward the start edge of the alignment container in the masonry axis.*/ end; /* The items are packed flush to each other toward the end edge of the alignment container in the masonry axis.*/ center; The items are packed flush to each other toward the center of the alignment container along the masonry axis.</dd>
+</dl>    
 
-    </div>    
+</div>
 
-    </dl>
-   
-    </main>
+  
 
-    <footer>
+   <div id="footer">
 
-    
-      <p>
-        
+<footer>
+   <p>
         <span><strong>Name</strong>: Julian Burnley</span></p>
+
         <p><span><strong>Github</strong>: JUL2216252</span></p> <p><span><strong>Date</strong>: 3-26-2022</span></p>
-      
 
       </footer>
 
-</body>
+  </div>
+
 </div>
+</main> 
+</body>
+
 
 </html>
