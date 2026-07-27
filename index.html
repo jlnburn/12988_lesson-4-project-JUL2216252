@@ -1,52 +1,47 @@
 <!DOCTYPE html>
-
 <html lang="en">
-
 <head>
-<meta charset="utf-8">
-<meta name="author" content="Julian Burnley">
-    <meta name="description" content="CSS Grid">
-    <meta name="keywords" content="grid, 'grid layout', 'grid lines', 'grid template'">
-<title></title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CIS233DA | Lesson 4 Project</title>
+  <meta name="author" content="Julian Burnley">
+  <meta name="description" content="Julian Burnley's reflections on CSS Grid concepts from Lesson 4.">
+  <meta name="keywords" content="CSS Grid, reflections, web development, CIS233DA">
+  <link href="css/style.css" rel="stylesheet">
+  <script src="js/theme.js" defer></script>
 </head>
-
 <body>
+  <header>
+    <p class="eyebrow">Web Development Coursework</p>
+    <h1>Lesson 4 Project</h1>
+  </header>
 
-    <header>
+  <nav aria-label="Project navigation">
+    <ul>
+      <li><a href="index.html" aria-current="page">Home</a></li>
+      <li><a href="grid-cheatsheet.html">Grid Cheatsheet</a></li>
+      <li><a href="../12988_lesson-4-practice-activities-JUL2216252/index.html">Practice Activities</a></li>
+    </ul>
+    <button class="theme-toggle" type="button" aria-pressed="false">Dark Mode</button>
+  </nav>
 
-        <h1>Lesson 4 Project</h1>
+  <main>
+    <section>
+      <h2>My Reflections</h2>
+      <p>Lesson 4 introduced several CSS Grid ideas that were new to me. First, named grid areas showed me how a page layout can be described clearly instead of positioning each section separately. I can use them to keep headers, navigation, content, sidebars, and footers organized in future projects.</p>
+      <p>Second, I learned the difference between an explicit grid and an implicit grid. Knowing when the browser creates extra tracks will help me prevent unexpected layouts when content grows. Third, I learned how feature queries can provide a fallback layout. This gives older browsers a usable page while modern browsers receive the Grid design.</p>
+    </section>
 
-        <nav>
-            <ul>
-              <li><a href="./index.html">Home</a></li>
-              <li><a href="./grid-cheatsheet.html">Cheatsheet</a></li>
-              <li><a href="../12988_lesson-4-practice-activities-JUL2216252/index.html">Practice Activity</a></li>
-            </ul>
-         </nav>
+    <section>
+      <h2>My Next Steps</h2>
+      <p>I want to explore responsive Grid layouts in more depth, especially <code>minmax()</code>, <code>auto-fit</code>, and <code>auto-fill</code>. These tools can make layouts adapt without relying on many media queries, but their differences require practice. I plan to build several small galleries at different viewport widths, inspect the grid tracks in browser developer tools, and compare the results until I can predict how each value behaves.</p>
+    </section>
+  </main>
 
-
-
-    </header>
-
-    <main>
-         <h2>My Reflections</h2>
-         <p>CSS grid layout is a concept that provides more precision and flexibility to website planning and layout, by depending on rows and columns forming a grid. First, css grid layout is similar to flexbox, which makes it somewhat familiar. Second, css grid allows the use of other components like floats and lastly, grid lines things up in 2 directions allowing for more precise layout.  </p>
-
-         <h2>My Next Steps</h2>
-         <p>Fallback is the most important aspect of the lesson I would pay more attention to, because of its importance, since css grid is fairly new. Knowing how to integrate the necessary property overrides is essential.</p>
-    </main>
-    <p><strong>Course Info</strong>
-        <span><strong>Course</strong>: CIS233DA</span>
-        <span><strong>Section</strong>: 12988</span>
-        <span><strong>Instructor</strong>:Brian Thurber</span>
-      </p>
-      <p>
-        <strong>Student Info</strong>
-        <span><strong>Name</strong>: Julian Burnley</span>
-        <span><strong>MEID</strong>: JUL2216252</span>
-      </p>
+  <footer>
+    <p>Developed by: Julian Burnley</p>
+    <p>Email: <a href="mailto:julian@julianburnley.com">julian@julianburnley.com</a></p>
+    <p>Date: July 26, 2026</p>
   </footer>
-
 </body>
-
 </html>

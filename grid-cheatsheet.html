@@ -1,343 +1,79 @@
 <!DOCTYPE html>
-
 <html lang="en">
-
 <head>
-<meta charset="utf-8">
-<meta name="author" content="Julian Burnley">
-    <meta name="description" content="grid cheatsheet">
-    <meta name="keywords" content="grid, 'grid layout', 'grid lines', 'grid template'">
-
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Fira+Sans:wght@100&family=IBM+Plex+Sans+Arabic:wght@100&family=Open+Sans:wght@300&family=PT+Sans&family=Red+Hat+Mono:wght@300&family=Roboto+Mono:wght@100&display=swap');
-        </style>
-<title>Grid CheatSheet</title>
-<link href="../12988_lesson-4-project-JUL2216252/css/style.css" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CIS233DA | CSS Grid Cheatsheet</title>
+  <meta name="author" content="Julian Burnley">
+  <meta name="description" content="A reference for CSS Grid terminology, properties, and common values.">
+  <meta name="keywords" content="CSS Grid, cheatsheet, properties, terminology">
+  <link href="css/style.css" rel="stylesheet">
+  <script src="js/theme.js" defer></script>
 </head>
-
 <body>
-<main>
-<div class="grid">
-
-    <header>
-
-        <h1>Lesson 4 Project</h1>
-        
-<div class="navigation">
-        <nav>
-            <ul>
-              <li><a href="./index.html">Home</a></li>
-              <li><a href="./grid-cheatsheet.html">Grid Cheatsheet</a></li>
-              <li><a href="../12988_lesson-4-practice-activities-JUL2216252/index.html">Practice Activities</a></li>
-            </ul>
-         </nav>
-        </div>
-
-
-
-    </header>
-
-
-
-    <h2 class="hterm">Terminology</h2>
-
-
-    <div class="termlist">
-
-    <dl class="Terminology">
-
- <div class="term">
-        <dt>Grid Container</dt>
-</div>
-
-<div class="desc">
-        <dd>The grid container holds all the contents placed on the grid.</dd>
-</div>   
-
-<div class="term">   
-        <dt>Grid Item</dt>
-</div>
-
-<div class="desc">
-        <dd>The contents of the grid container are called the grid items.</dd>
-</div>
-
-<div class="term">   
-        <dt>Track</dt>
-</div> 
-
-<div class="desc">
-        <dd>The track runs from one end of the container to the other.</dd>
-</div> 
-        
-<div class="term">
-        <dt>Cell</dt>
-</div>
-
-<div class="desc">
-        <dd>The cell are squares or rectangles formed by the rows and columns.</dd>
-</div> 
-    
-
-<div class="term">
-        <dt>Area</dt>
-</div>
-
-<div class="desc">
-       <dd>A rectangle or square of two or more grid cells.</dd>
-</div> 
-    
-
-<div class="term">   
-        <dt>Explicit Grid</dt>
-</div>
-
-<div class="desc">
-        <dd>The template columns, rows and area form the explicit grid.</dd>
-</div>    
-    
-<div class="term">    
-        <dt>Implicit Grid</dt>
-</div>
-
-<div class="desc">
-        <dd> Tracks automatically generated when the grid container adds grid lines.</dd>
-</div> 
-
-<div class="term">
-        <dt>Grid Template</dt>
-</div>
-
-<div class="desc">
-        <dd>The grid template defines the grid columns, rows and areas.</dd>
-</div>
-    
-<div class="term">   
-        <dt>Gutters</dt>
-</div>
-
-<div class="desc">
-        <dd>The spaces between grid tracks are called Gutters.</dd>
-</div>       
-    
-<div class="term">  
-        <dt>Grid Naming</dt>
-</div>
-
-<div class="desc">
-        <dd>When grid lines are assigned names that define a grid area.</dd>
-</div>
-
-</dl>
-
-</div>
-
-</div>
-
-<div class="properties">
-
-    <h2 class="hprop">Properties</h2>
-
-
-
-<dl class="Proplist">
-
-<div class="prop1">
-
-        <dt>column-gap;</dt>
-</div>
-
-<div class="def1">
-    <dd>                length;    /*A specified length that will set the gap between the columns*/ normal; /*Default value. Specifies a normal gap between the columns. */ </dd>
-</div>
-
-<div class="prop2">  
-    <dt>grid-template-rows;</dt>
-</div>
-
-<div class="def2">
-     <dd>       none; /*No size is set. Rows are created if needed */ auto; /*The size of the rows is determined by the size of the container. */ </dd>
-</div>
-    
-<div class="prop3"> 
-    <dt>grid-template-columns;</dt>
-</div>
-
-<div class="def3">
-     <dd>none; /*Default value. Columns are created if needed */  max-content;  /*Sets the size of each column to depend on the largest item in the column */</dd>
-</div>
-    
-<div class="prop4"> 
-    <dt>grid-template-areas;</dt>
-</div>
-
-<div class="def4">
-    <dd>none; /*Default value. No named grid areas. */ itemnames; /*A sequence that specifies how each columns and row should display */</dd>
-</div>  
-
-<div class="prop5">    
-    <dt>grid-auto-rows;</dt>
-</div>
-
-<div class="def5">
-    <dd>auto; /*Default value. The size of the rows is determined by the size of the largest item in the row */ max-content; /*Sets the size of each row to depend on the largest item in the row */ </dd>
-</div>
-
-<div class="prop6">    
-    <dt>grid-auto-columns;</dt>
-</div>
-
-<div class="def6">
-        <dd>auto; /* 	Default value. The size of the columns is determined by the size of the container*/ max-content; /*Sets the size of each column depending on the largest item in the column */  </dd>
-    </div>     
-
-    <div class="prop7"> 
-        <dt>grid-auto-flow;</dt>
-    </div>
-
-<div class="def7"> 
-        <dd>row;  column /*Places items by filling each column */ dense;  /* Place items to fill any holes in the grid*/</dd>
-</div>
-
-<div class="prop8"> 
-    <dt>grid-area;</dt>
-</div>
-
-<div class="def8">
-    <dd>grid-row-start; /*Specifies on which row to start displaying the item. */ grid-row-end; /*	Specifies on which row-line to stop displaying the item, or how many rows to span. */ </dd>
-</div> 
-
-   <div class="prop9">    
-   <dt>grid-column;</dt>
-</div>
-
-<div class="def9">
-    <dd>grid-column-start; /*Specifies on which column to start displaying the item. */ grid-column-end; /*Specifies on which column-line to stop displaying the item, or how many columns to span. */</dd>
-</div>
-
-    
-<div class="prop10"> 
-    <dt>grid-column-end;</dt>
-</div>
-
-<div class="def10">
-        <dd>auto; /*Default value. The item will span one column */ span n;  /*Specifies the number of columns the item will span */ </dd>
-
-</div>
-
- <div class="prop11"> 
-    <dt>grid-column-gap;</dt>
- </div>
-
- <div class="def11">
-       <dd>length;  /*Any legal length value, like px or %. 0 is the default value. */</dd>
-</div>
-
-
-<div class="prop12"> 
-    <dt>grid-column-start;</dt>
-</div>
-
-<div class="def12">
-        <dd>auto; /* Default value. The item will be placed following the flow*/ span n; /*Specifies the number of columns the item will span */</dd>
-</div>
-
-<div class="prop13"> 
-     <dt>grid-gap;</dt>
-</div>
-
-<div class="def13">
-        <dd>grid-row-gap;  /* Sets the size of the gap between the rows in a grid layout. 0 is the default value*/ grid-column-gap; /*Sets the size of the gap between the columns in a grid layout. 0 is the default value */</dd>
-</div>
-
-
-<div class="prop14">    
-<dt>grid-row;</dt>
-</div>
-
-<div class="def14">
-        <dd>grid-row-start; /*	Specifies on which row to start displaying the item.*/ grid-row-end; /*	Specifies on which row-line to stop displaying the item, or how many rows to span. */</dd>
-</div>
-
-<div class="prop15"> 
-    <dt>grid-row-end;</dt>
-</div>
-
-<div class="def15">
-        <dd>auto; /*Default value. The item will span one row. */ span n; /* Specifies the number of rows the item will span.*/ </dd>
-</div>
-
-<div class="prop16"> 
-    <dt>grid-row-gap;</dt>
-</div>
-
-<div class="def16">
-        <dd>length; /*Any legal length value, like px or %. 0 is the default value */</dd>
-</div>
-
-<div class="prop17"> 
-    <dt>grid-row-start;</dt>
-</div>
-
-<div class="def17">
-      <dd>auto; /* Default value. The item will be placed by following the flow.*/ row-line; /* 	Specifies on which row to start the display of the item.*/</dd>
-</div>
-    
-<div class="prop18"> 
-   <dt>grid-template;</dt>
-</div>
-
-<div class="def18">
-        <dd>grid-template rows/columns; /* Specifies the size(s) of the columns and rows*/ grid-template-areas; /*Specifies the grid layout using named items */ </dd>
-</div>
-    
-<div class="prop19"> 
-   <dt>masonry-auto-flow;</dt>
-</div>
-
-<div class="def19">
-        <dd>pack; /* As per the default masonry algorithm, items will be placed into the track with the most room.*/ next; /*Items will be placed one after the other in the grid axis. */  </dd>
-</div>
-
-<div class="prop20"> 
-   <dt>align-tracks;</dt>
-</div>
-
-<div class="def20">
-        <dd>start; /* The items are packed flush to each other toward the start edge of the alignment container in the masonry axis.*/ end; /* The items are packed flush to each other toward the end edge of the alignment container in the masonry axis.*/</dd>
-</div>
-
-<div class="prop21"> 
-    <dt>justify-tracks;</dt>
-</div>
-
-<div class="def21">
-     
-            <dd>>start; /* The items are packed flush to each other toward the start edge of the alignment container in the masonry axis.*/ end;  /* The items are packed flush to each other toward the end edge of the alignment container in the masonry axis.*/</dd>
-</div>
-
-
-</dl>    
-
-</div>
-
-  
-
-   <div id="footer">
-
-<footer>
-   <p>
-        <span><strong>Name</strong>: Julian Burnley</span></p>
-
-        <p><span><strong>Github</strong>: JUL2216252</span></p> <p><span><strong>Date</strong>: 3-26-2022</span></p>
-
-      </footer>
-
-  </div>
-
-</div>
-</main> 
+  <header>
+    <p class="eyebrow">Web Development Coursework</p>
+    <h1>Lesson 4 Project</h1>
+  </header>
+
+  <nav aria-label="Project navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="grid-cheatsheet.html" aria-current="page">Grid Cheatsheet</a></li>
+      <li><a href="../12988_lesson-4-practice-activities-JUL2216252/index.html">Practice Activities</a></li>
+    </ul>
+    <button class="theme-toggle" type="button" aria-pressed="false">Dark Mode</button>
+  </nav>
+
+  <main>
+    <h2>Terminology</h2>
+    <dl class="terminology">
+      <dt>Grid Container</dt><dd>The element whose children are arranged using Grid.</dd>
+      <dt>Grid Item</dt><dd>A direct child participating in a grid layout.</dd>
+      <dt>Track</dt><dd>The space between two neighboring grid lines.</dd>
+      <dt>Cell</dt><dd>The smallest area formed by one row and one column.</dd>
+      <dt>Area</dt><dd>A rectangular group of one or more grid cells.</dd>
+      <dt>Explicit Grid</dt><dd>Rows and columns deliberately defined in the stylesheet.</dd>
+      <dt>Implicit Grid</dt><dd>Extra tracks the browser creates for content outside the explicit grid.</dd>
+      <dt>Grid Template</dt><dd>The declared rows, columns, and named areas of a grid.</dd>
+      <dt>Gutters</dt><dd>The spacing between adjacent grid tracks.</dd>
+      <dt>Grid Naming</dt><dd>Giving lines or areas meaningful names for clearer placement rules.</dd>
+    </dl>
+
+    <h2>Properties</h2>
+    <dl class="properties">
+      <div><dt>display</dt><dd>Grid container</dd><dd><code>grid; /* block grid */</code><code>inline-grid; /* inline grid */</code></dd></div>
+      <div><dt>grid-template-columns</dt><dd>Grid container</dd><dd><code>&lt;track-list&gt;; /* explicit columns */</code><code>none; /* no explicit columns */</code></dd></div>
+      <div><dt>grid-template-rows</dt><dd>Grid container</dd><dd><code>&lt;track-list&gt;; /* explicit rows */</code><code>none; /* no explicit rows */</code></dd></div>
+      <div><dt>grid-template-areas</dt><dd>Grid container</dd><dd><code>"name name"; /* named areas */</code><code>none; /* no named areas */</code></dd></div>
+      <div><dt>grid-template</dt><dd>Grid container</dd><dd><code>&lt;rows&gt; / &lt;columns&gt;; /* template shorthand */</code><code>none; /* reset template */</code></dd></div>
+      <div><dt>grid-auto-columns</dt><dd>Grid container</dd><dd><code>&lt;track-size&gt;; /* implicit column size */</code><code>auto; /* content-based size */</code></dd></div>
+      <div><dt>grid-auto-rows</dt><dd>Grid container</dd><dd><code>&lt;track-size&gt;; /* implicit row size */</code><code>auto; /* content-based size */</code></dd></div>
+      <div><dt>grid-auto-flow</dt><dd>Grid container</dd><dd><code>row; /* fill rows */</code><code>column dense; /* fill columns and gaps */</code></dd></div>
+      <div><dt>grid</dt><dd>Grid container</dd><dd><code>&lt;template&gt;; /* grid shorthand */</code><code>none; /* reset grid */</code></dd></div>
+      <div><dt>row-gap</dt><dd>Grid container</dd><dd><code>&lt;length&gt;; /* row gutter */</code><code>normal; /* default gap */</code></dd></div>
+      <div><dt>column-gap</dt><dd>Grid container</dd><dd><code>&lt;length&gt;; /* column gutter */</code><code>normal; /* default gap */</code></dd></div>
+      <div><dt>gap</dt><dd>Grid container</dd><dd><code>&lt;row&gt; &lt;column&gt;; /* gutter shorthand */</code><code>&lt;length&gt;; /* equal gutters */</code></dd></div>
+      <div><dt>justify-items</dt><dd>Grid container</dd><dd><code>stretch; /* fill inline axis */</code><code>center; /* center inline */</code></dd></div>
+      <div><dt>align-items</dt><dd>Grid container</dd><dd><code>stretch; /* fill block axis */</code><code>center; /* center vertically */</code></dd></div>
+      <div><dt>place-items</dt><dd>Grid container</dd><dd><code>&lt;align&gt; &lt;justify&gt;; /* item alignment shorthand */</code></dd></div>
+      <div><dt>justify-content</dt><dd>Grid container</dd><dd><code>start; /* pack at inline start */</code><code>space-between; /* distribute tracks */</code></dd></div>
+      <div><dt>align-content</dt><dd>Grid container</dd><dd><code>start; /* pack at block start */</code><code>space-around; /* distribute tracks */</code></dd></div>
+      <div><dt>place-content</dt><dd>Grid container</dd><dd><code>&lt;align&gt; &lt;justify&gt;; /* content alignment shorthand */</code></dd></div>
+      <div><dt>grid-column-start</dt><dd>Grid item</dd><dd><code>&lt;line&gt;; /* starting column line */</code><code>span &lt;number&gt;; /* span tracks */</code></dd></div>
+      <div><dt>grid-column-end</dt><dd>Grid item</dd><dd><code>&lt;line&gt;; /* ending column line */</code><code>span &lt;number&gt;; /* span tracks */</code></dd></div>
+      <div><dt>grid-row-start</dt><dd>Grid item</dd><dd><code>&lt;line&gt;; /* starting row line */</code><code>span &lt;number&gt;; /* span tracks */</code></dd></div>
+      <div><dt>grid-row-end</dt><dd>Grid item</dd><dd><code>&lt;line&gt;; /* ending row line */</code><code>span &lt;number&gt;; /* span tracks */</code></dd></div>
+      <div><dt>grid-column</dt><dd>Grid item</dd><dd><code>&lt;start&gt; / &lt;end&gt;; /* column placement */</code></dd></div>
+      <div><dt>grid-row</dt><dd>Grid item</dd><dd><code>&lt;start&gt; / &lt;end&gt;; /* row placement */</code></dd></div>
+      <div><dt>grid-area</dt><dd>Grid item</dd><dd><code>&lt;name&gt;; /* named area */</code><code>&lt;row-start&gt; / &lt;column-start&gt; / &lt;row-end&gt; / &lt;column-end&gt;; /* line placement */</code></dd></div>
+    </dl>
+  </main>
+
+  <footer>
+    <p>Developed by: Julian Burnley</p>
+    <p>Email: <a href="mailto:julian@julianburnley.com">julian@julianburnley.com</a></p>
+    <p>Date: July 26, 2026</p>
+  </footer>
 </body>
-
-
 </html>
